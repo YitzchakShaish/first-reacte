@@ -1,0 +1,44 @@
+.time {
+  display: inline-flex; 
+  justify-content: center;
+
+  font-size: larger;
+  color: rgb(149, 149, 214);
+  background-color: aquamarine;
+
+  border-radius: 5px;
+  padding: 5px 10px; 
+}
+
+
+
+/* App.css */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* תוכן ראשי (האמצע) */
+.main {
+  flex: 1; /* דוחף את ה-footer למטה */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* רספונסיבי */
+  gap: 1rem;
+  padding: 1rem;
+}
+
+
+@media (max-width: 900px) {
+  .main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+} 
+
+@media (max-width: 600px) {
+  .main {
+    flex-direction: column;
+  }
+} 
